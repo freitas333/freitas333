@@ -1,7 +1,7 @@
-##Ola, sou Breno Freitas
-tenho 15 anos, quero ser engenheiro civil, e hoje estudo para aprimorar meus conhecimento na internet
-gosto de acompanhar futebol, jogo na base do cruzeiro, e torço pro real madrid
-tambem gosto de UFC e jogar no computador
+## Olá, sou Breno Freitas
+Tenho 15 anos, quero ser engenheiro civil, e hoje estudo para aprimorar meus conhecimento na internet.
+Gosto de acompanhar futebol, jogo na base do Cruzeiro, e torço pro Real Madrid
+Também gosto de UFC e jogar no computador.
 Estou aprendendo:
 Lógica de programação; 
 Fundamentos UI / UX; 
