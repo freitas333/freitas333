@@ -1,16 +1,11 @@
-## Hi there 👋
-
-<!--
-**freitas333/freitas333** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+##Ola, sou Breno Freitas
+tenho 15 anos, quero ser engenheiro civil, e hoje estudo para aprimorar meus conhecimento na internet
+gosto de acompanhar futebol, jogo na base do cruzeiro, e torço pro real madrid
+tambem gosto de UFC e jogar no computador
+Estou aprendendo:
+Lógica de programação; 
+Fundamentos UI / UX; 
+Inovação Social e Científica e Empreendedorismo; 
+Segurança da Informação e Proteção de Dados; 
+Arquitetura de Hardware e Software; 
+Versionamento e Colaboração.
